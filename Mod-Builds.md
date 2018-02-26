@@ -8,3 +8,6 @@ These mods are all made by Patrick Vasile
 
 [Alone](https://drive.google.com/file/d/1xIIKCcU7jcolKBADV9xumk0fabvv3Lj6/view?usp=sharing)
 
+### Sound and Audio Mod
+
+[Silent Tanks](https://drive.google.com/file/d/1CkYrqgXQPfP5D2NDLBne-9IG17ZF04oV/view?usp=sharing)
