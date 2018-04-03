@@ -6,7 +6,7 @@ In the Rebuild of the game alone, I'm going to try to implement comments made by
 
 ## Silent Tanks
 
-
+For the rebuild for this one, I'm not entirely sure how I will go about it, everyone loved the game. It hit all the points that I was aiming to hit. Some comments from Pippin Barr were to possibly change the frame rate of the game, to make it jump and skip like old silent films. It could definitely be something that I will try to accomplish. Most of the things i can try to adjust will be more aesthetic rather than gameplay.    
 
 ## Makers Complex
 
