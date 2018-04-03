@@ -1,10 +1,11 @@
 # Alone
 
-Download Link: [Alone](https://drive.google.com/file/d/1xIIKCcU7jcolKBADV9xumk0fabvv3Lj6/view)
+Download for Mac OS X
 
 # Silent Tanks
 
-Dow
+Download for Mac OS X
 
 # Makers Complex
 
+Download for Mac OS X
