@@ -8,4 +8,4 @@
 
 [ReBuilds](https://github.com/pvasile/CART415/wiki/ReBuilds)
 
-[Final Thoughts](https://github.com/pvasile/CART415/wiki/FinalThoughts)
+[Final Thoughts](https://github.com/pvasile/CART415/wiki/Final-Thoughts)
