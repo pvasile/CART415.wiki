@@ -6,3 +6,6 @@
 
 [3D Models](https://github.com/pvasile/CART415/wiki/3D-Models)
 
+[ReBuilds](https://github.com/pvasile/CART415/wiki/ReBuilds)
+
+[Final Thoughts](https://github.com/pvasile/CART415/wiki/FinalThoughts)
