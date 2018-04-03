@@ -2,7 +2,7 @@
 
 ## Alone
 
-
+In the Rebuild of the game alone, I'm going to try to implement comments made by Pippin Barr and classmates. Some comments made are to possibly add a feature of shouting for help, to allow for their to be more of a player interaction towards the game. Also possibly adding a light that follows the opposing enemy tank, to cast creepy and spooky looking shadows. There was another comment made about being able to hide. I would really love to implement this in the game, it would create for a really nice experience of being able to hide from the monster. Although I feel like I would run into some problems with the spawning system. It could be something to test. 
 
 ## Silent Tanks
 
