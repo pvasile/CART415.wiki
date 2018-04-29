@@ -51,3 +51,9 @@ Use the arrow keys to navigate Use the E key to go through doors (you are not ab
 ![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/LoadingScreen.png)
 ![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/Hallway.png)
 ![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/Classroom.png)
+
+# Developer and Contact Info
+
+* Patrick Vasile
+* email: p.vasile45@gmail.com
+* Currently student at Concordia University in Montreal, in the Computation Arts program. Playing video games is the activity I've been doing the longest in life. At the time of writing this, I'm 21. I've been playing video games since i was 4. Nearly my entire life has been spent playing video games. I always knew that one day, I would be working on them myself. Playing games puts you in a world of someone else's creation, but creating them yourself allows for you to be the creator of worlds, and experiences, and I think that is one of the great parts about video development and my connection to it. 
