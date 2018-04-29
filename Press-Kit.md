@@ -8,6 +8,8 @@ WASD are your controls. There is no way to defend yourself. Goodluck.
 
 [Alone Trailer](https://youtu.be/uh5Af5SpVi8)
 
+![Alone The Game](https://raw.githubusercontent.com/pvasile/CART415/master/Alone%20The%20Game%20by%20Patrick%20Vasile.png)
+
 # Silent Tanks
 
 Download for Mac OS X [Silent Tanks](https://drive.google.com/drive/folders/1PonGSO8P5MhHptL3nXWn0mDa9Bo2bcLO?usp=sharing)
@@ -36,4 +38,4 @@ Controls
 
 Use the arrow keys to navigate Use the E key to go through doors (you are not able to pass through ALL doors, their will be an on screen prompt that says E to Enter)
 
-[Makers Complex](https://youtu.be/1cjjQNcgIPc)
+[Makers Complex Trailer](https://youtu.be/1cjjQNcgIPc)
