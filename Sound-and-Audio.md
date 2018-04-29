@@ -1,5 +1,26 @@
 ## Sound and Audio Mod
 
+### References looked at before build
+
+- [Sound in Video Games and Film] (http://filmsound.org/game-audio/film_game_paralles.htm)
+ Article that discusses the actuality of silent films and classic video games. Mentioning how silent films, were not truly silent, but that in that time of recording such movies. There was no device capable to record audio and synchronize the sound to film. Just as early video games, the sounds and music were triggered by code within the machine itself. They weren't actually within the game itself.
+
+- [Tenabra] (https://www.rockpapershotgun.com/2016/12/01/tenebra-free-horror-game/)
+
+ Horror game inspired by silent films
+
+- [Charlie Chaplin](https://youtu.be/mpjEyBKSfJQ)
+- [Buster Keaton](https://youtu.be/4ooa95KQb8M)
+
+ Charlie Chaplin and Buster Keaton were of the great minds that went into making silent films. Known for their roles for silent films. Chaplin and Keaton both used acting and movement as a form of dialogue, rather than using voice to get a cross the story.
+
+- [Mickey Mouse](https://youtu.be/kCZPzHg0h80) 
+
+ Some of Walt Disneys earliest works consisted of Steamboat Willie and Plane Crazy Mickey. Continuing with that theme of silence, dialogue was performed with action, and overly exaggerated movements. 
+
+- [Cuphead](https://youtu.be/tUzZQYpiI_U)
+- [Tenabra](https://www.youtube.com/watch?v=UMOBe3ySZ_4&t=380s)
+
 ### Pre Build
 
 Heavily inspired by silent films, I want to create something that speaks to the idea of how silent films portray sound. Charlie Chaplin and Buster Keaton are influences on this idea, with their performances in slapstick comedy films and scenes.  I also want to take music that would be heard when viewing these films to allow for that element of slapstick comedy to truly be felt. Also the game in itself is fairly wonky, even before modding it. It would be interesting if I could make the game and the feel of slapstick comedy be represented through the wonky mechanics of the game itself.
