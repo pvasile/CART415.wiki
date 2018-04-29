@@ -1,5 +1,31 @@
 ## 3D Models
 
+### References before build
+
+
+[Why Games Have Loading Screens](https://www.scienceabc.com/innovation/why-do-video-games-have-loading-screens.html)
+
+This text goes on to speak about why games have loading screens, and why they are necessary. Talking about how certain games, that are very graphic heavy, or include a lot of assets such as 3D models, sounds, lights etc. require for there to be a longer loading time in order to have the game properly load in as the developers intended it to be.
+
+
+[The Art of Video Game Loading Screens](https://youtu.be/RSV4rHCPJ0M)
+
+Interesting video that gives a little backstory about video game loading screens, in why we use them, and how companies can disguise them now with more seamless gameplay. Lets hear it for video games
+
+[Pokemon Gameplay](https://youtu.be/0XuJVskYyD0?t=2m21s )
+
+In Pokemon red, or nearly every pokemon game for that matter, the game is never fully showing you everything that is going on. The player has to jump through cutscenes/loading screens/ black screens, in order to be in the next place environment. Examples of in Pokemon are when the player goes from inside a house, to outside of a house, and vise versa. The player is met with a black screen to which it then loads in the new environment.
+
+[Metal Gear Solid](https://youtu.be/WpG9XIfFkE0?t=15m18s)
+
+Same as in pokemon, Metal Gear Solid never entirely shows you everything that is going on in the game. It only shows what is important in that specific instance of the game. An example from Metal Gear Solid is when Snake is infiltrating the base. Only the front part of the base is being shown, until he crawls through a vent, to which the game does a cutscene and loads up a new section of inside the base.
+
+- Pokemon
+- Metal Gear
+- Skyrim
+- Resident Evil
+
+
 ### Pre Build
 
 I want to create something that is interesting, something that I would enjoy, maybe something that could create a dialogue. I want to use this chance of this 3D Mod to create something i could be proud of, and something that will relate to what i want to do in the future. Game environments are interesting. As players we always find ourselves in a game environment, but do we ever really notice them. Everything is built and put in the game, split apart from cutscenes and loading screens. What if I made so I could replicate that idea of going from space to space, while telling a story, and using the environment to also help in the story, to be related to it. 
