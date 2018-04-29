@@ -24,9 +24,11 @@ WASD for Movement SPACEBAR to Shoot
 
 [Silent Tanks Trailer](https://youtu.be/mTQTipIpZf8)
 
-![Silent Tanks] (https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.47%20PM.png)
-![Silent Tanks] (https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.55%20PM.png)
-![Silent Tanks] (https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-04-09%20at%203.39.38%20PM.png)
+![Silent Tanks](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.47%20PM.png)
+
+![Silent Tanks](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-02-15%20at%2012.47.55%20PM.png)
+
+![Silent Tanks](https://raw.githubusercontent.com/pvasile/CART415/master/Screen%20Shot%202018-04-09%20at%203.39.38%20PM.png)
 
 # Makers Complex
 
@@ -46,6 +48,6 @@ Use the arrow keys to navigate Use the E key to go through doors (you are not ab
 
 [Makers Complex Trailer](https://youtu.be/1cjjQNcgIPc)
 
-![Makers Complex] ( https://raw.githubusercontent.com/pvasile/CART415/master/LoadingScreen.png)
-![Makers Complex] ( https://raw.githubusercontent.com/pvasile/CART415/master/Hallway.png)
-![Makers Complex] (https://raw.githubusercontent.com/pvasile/CART415/master/Classroom.png)
+![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/LoadingScreen.png)
+![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/Hallway.png)
+![Makers Complex](https://raw.githubusercontent.com/pvasile/CART415/master/Classroom.png)
