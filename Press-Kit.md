@@ -9,6 +9,7 @@ WASD are your controls. There is no way to defend yourself. Goodluck.
 [Alone Trailer](https://youtu.be/uh5Af5SpVi8)
 
 ![Alone The Game](https://raw.githubusercontent.com/pvasile/CART415/master/Alone%20The%20Game%20by%20Patrick%20Vasile.png)
+![Alone The Game](Screen Shot 2018-04-09 at 3.25.38 PM.png)
 
 # Silent Tanks
 
